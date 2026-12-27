@@ -1,88 +1,164 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-CA">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Mark Michalak - Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mark Michalak — Software Developer in London, Ontario</title>
+  <meta name="description" content="Explore Mark Michalak’s web and mobile projects, from a library for saved videos to a daily quote app. Based in London, Ontario.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="icon" href="assets/mm.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/dm-sans-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
 </head>
-<body>
-  <header>
-    <h1>Mark Michalak</h1>
-    <p>Junior Software Developer | Open to Work</p>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M4 1.5h16A2.5 2.5 0 0 1 22.5 4v16a2.5 2.5 0 0 1-2.5 2.5H4A2.5 2.5 0 0 1 1.5 20V4A2.5 2.5 0 0 1 4 1.5zm.75 8H8v10H4.75zM6.4 4.3a1.86 1.86 0 1 0 0 3.72 1.86 1.86 0 1 0 0-3.72zM10 9.5v10h3.2V14c0-2.8 3.4-3 3.4 0v5.5h3.2v-6.2c0-4.8-4.8-5-6.6-2.7V9.5z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.6 22.4c.57.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.27-5.25-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.16 1.18a11.1 11.1 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.73.8 1.18 1.83 1.18 3.09 0 4.42-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.14c0 .3.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="spark" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0Q22 18 40 20 22 22 20 40 18 22 0 20 18 18 20 0"/></symbol>
+  </svg>
+
+  <header class="wrap">
+    <a class="logo" href="#top" aria-label="Mark Michalak home"><img src="assets/mm.svg" alt="Mark Michalak" width="69" height="27"></a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="pill resume" href="assets/resume.pdf" download="Mark-Michalak-Resume.pdf">Resume <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
   </header>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I'm a passionate software developer based in London, Ontario, currently studying Computer Programming and Analysis at Fanshawe College while working as a Site Foreman. I enjoy building web and mobile applications that solve real-world problems.
-    </p>
-  </section>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <div class="intro">
+        <div class="status">Available for work</div>
+        <h1 id="intro">Hi, I’m <span>Mark<svg aria-hidden="true" viewBox="0 0 280 24" preserveAspectRatio="none"><path d="M3 20C56 1 185-6 276 10Q282 14 274 15C171 7 77 13 6 24Q0 24 3 20" fill="currentColor"/></svg></span><b>.</b></h1>
+        <p>I’m a <strong>software developer</strong> based in London, Ontario. I build web and mobile apps with a site foreman’s eye for detail.</p>
+        <div class="actions">
+          <a class="pill primary" href="#projects">View projects</a>
+          <div class="social">
+            <a href="https://github.com/MarkMichalak" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+            <a href="https://www.linkedin.com/in/mark-michalak-985b8b180/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#in"/></svg></a>
+            <a href="mailto:mark.michalak@hotmail.com" aria-label="Email Mark" title="Email Mark"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="illustration" aria-hidden="true">
+        <img src="assets/builder.webp" width="1254" height="1254" alt="" fetchpriority="high">
+        <svg class="spark large"><use href="#spark"/></svg>
+        <svg class="spark small"><use href="#spark"/></svg>
+        <svg class="spark tiny"><use href="#spark"/></svg>
+        <svg class="code" viewBox="0 0 70 46" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11 4 23l14 12M42 4 28 42m24-31 14 12-14 12"/></svg>
+      </div>
+    </section>
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <ul>
-      <li><strong>Video Stash App</strong> – React Native app that helps users save and categorize social media videos with AI.</li>
-      <li><strong>Economic Data Analyzer</strong> – C# app that parses XML and compares economic data using XPath.</li>
-      <li><strong>AI Job Automator</strong> – Workflow in n8n that auto-generates resumes and applies for jobs using OpenAI API.</li>
-      <li><strong>DailyQuotes App</strong> – Mobile app available on the Apple Store that delivers motivational quotes daily to users, built with React Native.</li>
-    </ul>
-  </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title"><svg class="burst" aria-hidden="true" viewBox="0 0 36 36"><path d="M18 0v36M0 18h36M5 5l26 26M5 31 31 5" stroke="currentColor" stroke-width="6"/></svg>Selected projects</h2>
+        <div class="controls" hidden>
+          <button class="circle" aria-label="Previous projects" aria-controls="gallery"><svg class="icon left" aria-hidden="true"><use href="#chevron"/></svg></button>
+          <button class="circle" aria-label="Next projects" aria-controls="gallery"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+        </div>
+      </div>
+      <ul id="gallery" aria-label="Project gallery">
+        <li>
+          <article>
+            <img src="assets/stash.svg" width="600" height="410" alt="">
+            <h3>Video Stash</h3>
+            <p>A personal library for videos saved across social platforms.</p>
+            <div class="tags"><span>React Native</span><span>AI</span></div>
+            <div class="detail">
+              <p>It’s easy to save a useful clip and forget which app you saw it in. I built Video Stash to keep those videos together in one place.</p>
+              <p>The app uses AI to sort saved clips by topic. When you’re looking for that workout or recipe again, you can start with a category.</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="assets/quotes.svg" width="600" height="410" alt="">
+            <h3>DailyQuotes</h3>
+            <p>An iPhone app that delivers a fresh motivational quote every day.</p>
+            <div class="tags"><span>React Native</span><span>iOS</span></div>
+            <div class="detail">
+              <p>I wanted a morning read that takes a few seconds. DailyQuotes gives you one thought to take into your day, without a feed to scroll through.</p>
+              <p>I built the app in React Native and published it on the App Store.</p>
+              <a href="https://github.com/MarkMichalak/App-DailyQuotes">App information on GitHub</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="assets/analyzer.svg" width="600" height="410" alt="">
+            <h3>Economic Data Analyzer</h3>
+            <p>A C# tool for comparing economic figures from XML files.</p>
+            <div class="tags"><span>C#</span><span>XML</span><span>XPath</span></div>
+            <div class="detail">
+              <p>Economic data can be buried several levels deep in an XML document. Comparing two figures by hand means finding the same fields in different records.</p>
+              <p>I used XPath queries in C# to pull those values out of the document so the application can compare them directly.</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="assets/jobs.svg" width="600" height="410" alt="">
+            <h3>AI Job Automator</h3>
+            <p>A workflow that tailors résumés and automates job applications.</p>
+            <div class="tags"><span>n8n</span><span>OpenAI API</span></div>
+            <div class="detail">
+              <p>I built this project to explore how much of a repetitive job application process I could automate.</p>
+              <p>The workflow uses the OpenAI API to generate a résumé for a job posting. I connected that step to the application process in n8n.</p>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
 
-  <section id="resume">
-    <h2>Resume</h2>
-    <a href="assets/resume.pdf" target="_blank" download>Download My Resume (PDF)</a>
-  </section>
+    <section id="about" class="split">
+      <h2>About me<b>.</b></h2>
+      <div>
+        <p>I’m Mark Michalak. I lead construction crews in London, Ontario, while studying Computer Programming and Analysis at Fanshawe College.</p>
+        <p>On site, I spend a lot of time asking the people doing the work what’s slowing them down. That’s where I like to start with software, too.</p>
+        <p>Away from the job site and the keyboard, I’m usually chasing a faster 5K.</p>
+        <div class="links">
+          <a id="resume" href="assets/resume.pdf" download="Mark-Michalak-Resume.pdf">Resume <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+          <a id="transcript" href="assets/transcript.pdf" download="Mark-Michalak-Transcript.pdf">Transcript <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+        </div>
+      </div>
+    </section>
 
-   <section id="transcript">
-    <h2>Transcript</h2>
-    <a href="assets/transcript.pdf" target="_blank" download>Download My Transcript (PDF)</a>
-  </section>
-
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: <a href="mailto:mark.michalak@hotmail.com">mark.michalak@hotmail.com</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/mark-michalak-985b8b180/" target="_blank">mark-michalak</a></p>
-    <p>GitHub: <a href="https://github.com/MarkMichalak" target="_blank">github.com/MarkMichalak</a></p>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 Mark Michalak. All rights reserved.</p>
+    <section id="contact" class="split">
+      <h2>Let’s talk<b>.</b></h2>
+      <div>
+        <p>I’m open to software development roles. Have a project in mind or a question about my work?</p>
+        <a class="email" href="mailto:mark.michalak@hotmail.com">mark.michalak@hotmail.com</a>
+        <div class="links">
+          <a href="https://github.com/MarkMichalak">GitHub</a>
+          <a href="https://www.linkedin.com/in/mark-michalak-985b8b180/">LinkedIn</a>
+          <button id="chat-button" hidden>Chat with my assistant</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© <span id="year">2026</span> Mark Michalak</span>
+    <a href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#chevron"/></svg></a>
   </footer>
+  <template id="expand-icon">
+    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>
+  </template>
+  <dialog id="project" aria-labelledby="project-name">
+    <form method="dialog"><button aria-label="Close project" class="circle"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div class="project-content"></div>
+  </dialog>
+  <dialog id="assistant" aria-label="Mark’s chat assistant">
+    <form method="dialog"><button aria-label="Close chat" class="circle"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div id="n8n-chat"><p role="status">Connecting to chat…</p></div>
+    <a href="mailto:mark.michalak@hotmail.com">Email Mark directly</a>
+  </dialog>
 </body>
-
-<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
-<script type="module">
-	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
-
-	createChat({
-	webhookUrl: 'https://mbm89.app.n8n.cloud/webhook/360d7f28-4873-4214-909e-a4ca3e7cadde/chat',
-	webhookConfig: {
-		method: 'POST',
-		headers: {}
-	},
-	target: '#n8n-chat',
-	mode: 'window',
-	chatInputKey: 'chatInput',
-	chatSessionKey: 'sessionId',
-	loadPreviousSession: true,
-	metadata: {},
-	showWelcomeScreen: false,
-	defaultLanguage: 'en',
-	initialMessages: [
-		'Welcome to MBMedia! 👋',
-		'My name is Ken. How can I assist you today?'
-	],
-	i18n: {
-		en: {
-			title: 'Hi there! 👋',
-			subtitle: "Start a chat. We're here to help you 24/7.",
-			footer: '',
-			getStarted: 'New Conversation',
-			inputPlaceholder: 'Type your question..',
-		},
-	},
-	enableStreaming: false,
-});
-</script>
 </html>
