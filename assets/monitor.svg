@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410">
+  <defs>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle r="1.45" cx="3" cy="3" fill="#191819"/>
+    </pattern>
+    <path id="star" d="M0-26Q3-3 22 0 3 3 0 26-3 3-22 0-3-3 0-26"/>
+  </defs>
+  <path fill="#c7e9bb" d="M0 0h600v410H0z"/>
+  <g stroke="#191819" stroke-width="6" fill="#191819" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-5 300 205)">
+      <path d="M250 322h100l-12-58h-76Z" fill="#fffbee"/>
+      <path d="M221 324h158" stroke-width="13"/>
+      <rect x="154" y="96" width="311" height="196" rx="21"/>
+      <rect x="144" y="86" width="311" height="196" rx="21" fill="#fffbee"/>
+      <rect x="165" y="107" width="269" height="151" rx="12"/>
+      <path d="M180 202h49l25-49 37 70 45-91 25 70h55" stroke="#72e1ac" stroke-width="10" fill="none"/>
+      <path d="M180 159h236" stroke="#ff845e" stroke-dasharray="10 13" stroke-width="4"/>
+    </g>
+    <use href="#star" transform="translate(103 151)" stroke-width="3"/>
+    <use href="#star" transform="translate(77 189) scale(.52)"/>
+    <use href="#star" transform="translate(488 279) scale(.75)" stroke-width="4" fill="#fffbef"/>
+    <path d="m469 104 24-23m-44 2 10-30m27 76 31-8" fill="none"/>
+  </g>
+</svg>
