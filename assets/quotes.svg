@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 410">
+  <defs>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle r="1.6" cx="3" cy="3" fill="#191819"/></pattern>
+    <path id="bubble" d="M-76-116H76a72 72 0 0 1 72 72v64a72 72 0 0 1-72 72H-6l-85 47 18-47h-3a72 72 0 0 1-72-72v-64a72 72 0 0 1 72-72Z"/>
+    <path id="quote" d="M0 0Q39-19 45-46C23-39 0-54 0-80a36 36 0 0 1 71-7Q86-23 8 16Z"/>
+    <path id="star" d="M0-30Q3-4 25 0 3 4 0 30-3 4-25 0-3-4 0-30"/>
+  </defs>
+  <path fill="#ffce89" d="M0 0h600v410H0z"/>
+  <g stroke="#191819" stroke-width="6" fill="#191819" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(299 196) rotate(7)">
+      <use href="#bubble" x="9" y="14"/>
+      <use href="#bubble" x="9" y="14" fill="url(#dots)"/>
+      <use href="#bubble" fill="#fffbef"/>
+      <g transform="translate(-83 44) scale(.99)">
+        <use href="#quote" x="4" y="4"/><use href="#quote" x="98" y="4"/>
+        <use href="#quote" fill="#ff622c"/><use href="#quote" x="94" fill="#ff622c"/>
+      </g>
+    </g>
+    <path d="m458 110 28-24m-49 3 12-30m24 76 37-6"/>
+    <use href="#star" transform="translate(114 141)" stroke-width="3"/>
+    <use href="#star" transform="translate(83 189) scale(.52)"/>
+    <use href="#star" transform="translate(466 304) scale(.8)" stroke-width="4" fill="#fffbed"/>
+  </g>
+</svg>
