@@ -18,11 +18,33 @@ function moveGallery(direction) {
 
 previous.addEventListener('click', () => moveGallery(-1));
 next.addEventListener('click', () => moveGallery(1));
-controls.hidden = false;
-gallery.classList.add('enhanced');
+// Without JavaScript the full gallery and all project notes remain in the page.
+const views = document.querySelector('.views');
+const cards = [...gallery.children];
+const groupCards = cards.filter(card => card.classList.contains('group-work'));
+views.querySelector('[data-view="all"] span').textContent = cards.length;
+views.querySelector('[data-view="group"] span').textContent = groupCards.length;
+
+function showProjects(view) {
+  const carousel = view === 'carousel';
+  controls.hidden = !carousel;
+  gallery.classList.toggle('carousel', carousel);
+  for (const button of views.querySelectorAll('button')) {
+    button.setAttribute('aria-pressed', String(button.dataset.view === view));
+  }
+  for (const card of cards) card.hidden = view === 'group' && !groupCards.includes(card);
+  gallery.scrollLeft = 0;
+}
+
+for (const button of views.querySelectorAll('button')) {
+  button.addEventListener('click', () => showProjects(button.dataset.view));
+}
+showProjects('carousel');
+views.hidden = false;
 
 // The full text stays inline when JavaScript or native dialogs are unavailable.
 if (project.showModal) {
+  gallery.classList.add('enhanced');
   for (const article of gallery.querySelectorAll('article')) {
     const heading = article.querySelector('h3');
     const detail = article.querySelector('.detail');
@@ -37,8 +59,9 @@ if (project.showModal) {
     detail.remove();
     trigger.addEventListener('click', () => {
       project.querySelector('.project-content').replaceChildren(
-        article.querySelector('img').cloneNode(), title,
-        article.querySelector('.tags').cloneNode(true), detail
+        article.querySelector('img').cloneNode(),
+        article.querySelector('.kind').cloneNode(true), title,
+        article.querySelector('p').cloneNode(true), detail
       );
       project.showModal();
       project.scrollTop = 0;

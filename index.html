@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mark Michalak — Software Developer in London, Ontario</title>
-  <meta name="description" content="Explore Mark Michalak’s web and mobile projects, from a library for saved videos to a daily quote app. Based in London, Ontario.">
+  <meta name="description" content="Explore Mark Michalak’s apps, team projects and Linux home server, with lessons from development and testing. Based in London, Ontario.">
   <meta name="theme-color" content="#faf9f5">
   <link rel="icon" href="assets/mm.svg" type="image/svg+xml">
   <link rel="preload" href="assets/dm-sans-700.woff" as="font" type="font/woff" crossorigin>
@@ -65,53 +65,240 @@
           <button class="circle" aria-label="Next projects" aria-controls="gallery"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
         </div>
       </div>
+      <div class="views" role="group" aria-label="Project views" hidden>
+        <button aria-pressed="true" aria-controls="gallery" data-view="carousel">Highlights</button>
+        <button aria-pressed="false" aria-controls="gallery" data-view="all">All projects <span></span></button>
+        <button aria-pressed="false" aria-controls="gallery" data-view="group">Group work <span></span></button>
+      </div>
       <ul id="gallery" aria-label="Project gallery">
         <li>
           <article>
-            <img src="assets/stash.svg" width="600" height="410" alt="">
-            <h3>Video Stash</h3>
-            <p>A personal library for videos saved across social platforms.</p>
-            <div class="tags"><span>React Native</span><span>AI</span></div>
+            <img src="assets/tandem.svg" width="600" height="410" alt="">
+            <div class="kind">Personal project <span>In development</span></div>
+            <h3>Tandem</h3>
+            <p>A running companion that grows as you log your training.</p>
+            <div class="tags"><span>React Native</span><span>TypeScript</span><span>SQLite</span></div>
             <div class="detail">
-              <p>It’s easy to save a useful clip and forget which app you saw it in. I built Video Stash to keep those videos together in one place.</p>
-              <p>The app uses AI to sort saved clips by topic. When you’re looking for that workout or recipe again, you can start with a category.</p>
+              <dl>
+                <dt>What I built</dt>
+                <dd>I’m building an app that turns a running goal into daily tasks. A recorded run can unlock a memory or help your companion grow, even when you’re offline.</dd>
+                <dt>What I learned</dt>
+                <dd>I learned to keep the run record separate from the celebration. Reopening a screen should replay the animation without awarding the run twice.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>On a rewards or fitness app, I’d test what happens after a restart, a repeated tap and an upgrade from an older version.</dd>
+              </dl>
+            </div>
+          </article>
+        </li>
+        <li class="group-work">
+          <article>
+            <img src="assets/connect.svg" width="600" height="410" alt="">
+            <div class="kind">Coursework <span>Group work</span></div>
+            <h3>ThisConnect</h3>
+            <p>Our class team built an app for discovering events at local businesses.</p>
+            <div class="tags"><span>React</span><span>TypeScript</span><span>Firebase</span></div>
+            <div class="detail">
+              <dl>
+                <dt>My contribution</dt>
+                <dd>I built business profile editing, event creation and reviews. I coordinated the database fields with classmates and used pull requests to review changes.</dd>
+                <dt>What I learned</dt>
+                <dd>To prevent a double click from creating two events, I blocked repeat submissions. That taught me to plan what the user sees while a save is in progress.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>I’d use that experience to test slow connections and repeated submissions on a booking site, then check that only one reservation was saved.</dd>
+              </dl>
             </div>
           </article>
         </li>
         <li>
           <article>
             <img src="assets/quotes.svg" width="600" height="410" alt="">
+            <div class="kind">Personal project <span>Published on iOS</span></div>
             <h3>DailyQuotes</h3>
-            <p>An iPhone app that delivers a fresh motivational quote every day.</p>
+            <p>An iPhone app that delivers one motivational quote a day.</p>
             <div class="tags"><span>React Native</span><span>iOS</span></div>
             <div class="detail">
-              <p>I wanted a morning read that takes a few seconds. DailyQuotes gives you one thought to take into your day, without a feed to scroll through.</p>
-              <p>I built the app in React Native and published it on the App Store.</p>
-              <a href="https://github.com/MarkMichalak/App-DailyQuotes">App information on GitHub</a>
+              <dl>
+                <dt>What I built</dt>
+                <dd>I built DailyQuotes in React Native and published it on the App Store. I also put together a support page and a privacy policy.</dd>
+                <dt>What I learned</dt>
+                <dd>Shipping my first version taught me to look at the whole experience. Someone who finds the app in the store needs a way to get help after they install it.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>I’d bring that perspective to release testing by checking the first launch, the daily content and the support links a customer will actually use.</dd>
+              </dl>
+              <a href="https://github.com/MarkMichalak/App-DailyQuotes">View support and privacy pages on GitHub</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="assets/atlas.svg" width="600" height="410" alt="">
+            <div class="kind">Personal project <span>Home server</span></div>
+            <h3>Atlas Homelab</h3>
+            <p>I turned a 2017 MacBook Pro into a Linux server for my own services.</p>
+            <div class="tags"><span>Ubuntu</span><span>Docker</span><span>Nginx</span></div>
+            <div class="detail">
+              <dl>
+                <dt>What I built</dt>
+                <dd>I installed Ubuntu Server, used Docker Compose to run services including Nextcloud, and set up an Nginx reverse proxy. I use Uptime Kuma to track availability and Dozzle to read container logs.</dd>
+                <dt>What I learned</dt>
+                <dd>I learned to follow a request through the system. When a page stops loading, the uptime check tells me when it happened. I can then check the proxy configuration and container logs to work out why.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>In a support or developer role, I could use the same approach to narrow down a service outage and document the steps someone else needs to reproduce it.</dd>
+              </dl>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="assets/goth.svg" width="600" height="410" alt="">
+            <div class="kind">Personal project <span>In development</span></div>
+            <h3>Goth Baddie Finder</h3>
+            <p>A choice-driven visual novel with branching stories and multiple endings.</p>
+            <div class="tags"><span>React Native</span><span>Expo</span><span>Jest</span></div>
+            <div class="detail">
+              <dl>
+                <dt>What I built</dt>
+                <dd>I’m developing an offline iOS game where choices affect the story. I’m adding interactive scenes with button alternatives for gestures and testing how the story resumes after a break.</dd>
+                <dt>What I learned</dt>
+                <dd>I learned to test the same scene several ways. Whether a player swipes, taps a button or skips an optional activity, their earlier story choices should still count.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>I’d apply that approach to accessibility and regression tests for any multi-step flow, especially when users can leave and return later.</dd>
+              </dl>
+            </div>
+          </article>
+        </li>
+        <li class="group-work">
+          <article>
+            <img src="assets/words.svg" width="600" height="410" alt="">
+            <div class="kind">Coursework <span>Group work</span></div>
+            <h3>Daily Word Game</h3>
+            <p>A classmate and I built a networked word game with a shared daily puzzle.</p>
+            <div class="tags"><span>C#</span><span>.NET</span><span>gRPC</span></div>
+            <div class="detail">
+              <dl>
+                <dt>My contribution</dt>
+                <dd>We co-wrote a console client and two C# services. One service picks and validates words. The other handles guesses and statistics, sending feedback to the client as you play.</dd>
+                <dt>What I learned</dt>
+                <dd>I learned to agree on message formats before connecting our code. We needed a common way to distinguish an invalid word from a valid but incorrect guess.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>When testing an API, I’d check the response and the resulting state. Here, an invalid word should leave the player with the same number of attempts.</dd>
+              </dl>
+              <a href="https://github.com/MarkMichalak/5060-Project2/tree/main/WordleGame">Explore the team’s C# code</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="assets/stash.svg" width="600" height="410" alt="">
+            <div class="kind">Coursework <span>Mobile app</span></div>
+            <h3>Video Stash</h3>
+            <p>A mobile library for saving and organizing YouTube videos.</p>
+            <div class="tags"><span>React Native</span><span>Expo</span><span>Firebase</span></div>
+            <div class="detail">
+              <dl>
+                <dt>What I built</dt>
+                <dd>I built an Expo app to save YouTube links and organize videos by category. I wanted to be able to find a workout again weeks after saving it.</dd>
+                <dt>What I learned</dt>
+                <dd>A missing navigation module stopped the app from bundling. I learned to trace the import that failed, check installed dependencies and rebuild before changing the screen itself.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>For a mobile release, I’d test a fresh install on both platforms so a package left over on my machine can’t hide a setup problem.</dd>
+              </dl>
+            </div>
+          </article>
+        </li>
+        <li class="group-work">
+          <article>
+            <img src="assets/match.svg" width="600" height="410" alt="">
+            <div class="kind">Coursework <span>Group work</span></div>
+            <h3>IT Match</h3>
+            <p>Our team built a web app for browsing profiles and finding matches.</p>
+            <div class="tags"><span>React</span><span>Firebase</span><span>Material UI</span></div>
+            <div class="detail">
+              <dl>
+                <dt>My contribution</dt>
+                <dd>I worked on sign-in, profile editing and membership access. When I split a single name field into separate fields, I updated how names appeared in the header, profile and browse cards.</dd>
+                <dt>What I learned</dt>
+                <dd>Changing a shared field taught me to check the screens my teammates built, too. An edit that looks fine on the profile page can still leave a blank name somewhere else.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>During code review, I’d flag every screen that reads a changed field and test both old accounts and new sign-ups.</dd>
+              </dl>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="assets/monitor.svg" width="600" height="410" alt="">
+            <div class="kind">Coursework <span>Solo</span></div>
+            <h3>Emissions Monitoring Simulator</h3>
+            <p>A C# client and server that process simulated emissions readings.</p>
+            <div class="tags"><span>C#</span><span>gRPC</span><span>SQLite</span></div>
+            <div class="detail">
+              <dl>
+                <dt>What I built</dt>
+                <dd>I built an ASP.NET Core service that accepts individual readings or a stream of them. It validates the data, flags readings above a threshold and saves results in SQLite for date-range reports.</dd>
+                <dt>What I learned</dt>
+                <dd>A reading can be unusually high and still be valid. I learned to separate checks for bad input from alerts about values worth investigating.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>For a monitoring dashboard, I’d test readings just below, at and above each limit. I’d also check that batch uploads and single submissions produce the same report.</dd>
+              </dl>
             </div>
           </article>
         </li>
         <li>
           <article>
             <img src="assets/analyzer.svg" width="600" height="410" alt="">
-            <h3>Economic Data Analyzer</h3>
-            <p>A C# tool for comparing economic figures from XML files.</p>
+            <div class="kind">Coursework <span>INFO-3138</span></div>
+            <h3>World Economic Data</h3>
+            <p>A C# console app that reports economic trends by region and year.</p>
             <div class="tags"><span>C#</span><span>XML</span><span>XPath</span></div>
             <div class="detail">
-              <p>Economic data can be buried several levels deep in an XML document. Comparing two figures by hand means finding the same fields in different records.</p>
-              <p>I used XPath queries in C# to pull those values out of the document so the application can compare them directly.</p>
+              <dl>
+                <dt>What I built</dt>
+                <dd>For INFO-3138 at Fanshawe, I built a console app that reads XML and reports inflation, interest rates and unemployment over a period of up to five years.</dd>
+                <dt>What I learned</dt>
+                <dd>A region name with an apostrophe could break my XPath query. Debugging that case taught me to test real names as well as the limits on the year range.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>When testing a report, I’d include names with punctuation and try both five-year and six-year ranges to check the boundary.</dd>
+              </dl>
             </div>
           </article>
         </li>
         <li>
           <article>
             <img src="assets/jobs.svg" width="600" height="410" alt="">
+            <div class="kind">Personal project</div>
             <h3>AI Job Automator</h3>
             <p>A workflow that tailors résumés and automates job applications.</p>
             <div class="tags"><span>n8n</span><span>OpenAI API</span></div>
             <div class="detail">
-              <p>I built this project to explore how much of a repetitive job application process I could automate.</p>
-              <p>The workflow uses the OpenAI API to generate a résumé for a job posting. I connected that step to the application process in n8n.</p>
+              <dl>
+                <dt>What I built</dt>
+                <dd>I connected a job posting to the OpenAI API in n8n and passed the generated résumé into the next steps of the application workflow.</dd>
+                <dt>What I learned</dt>
+                <dd>I learned to look at the output of each step. A résumé can read well and still leave out a qualification or include a claim the applicant never made.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>For a business workflow, I’d validate required fields and give a person a chance to review generated content before sending it.</dd>
+              </dl>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="assets/graphics.svg" width="600" height="410" alt="">
+            <div class="kind">Coursework <span>INFO-3111</span></div>
+            <h3>OpenGL Graphics</h3>
+            <p>A graphics exercise that turns eight coloured triangles into a star.</p>
+            <div class="tags"><span>C++</span><span>OpenGL</span></div>
+            <div class="detail">
+              <dl>
+                <dt>What I built</dt>
+                <dd>I extended a classroom example by defining 24 vertices with individual colours and updating the OpenGL draw call to render all eight triangles.</dd>
+                <dt>What I learned</dt>
+                <dd>I learned how the numbers in a vertex array translate into shapes on screen. Adjacent triangles can share a position but use different colours at that point.</dd>
+                <dt>How I’d apply it</dt>
+                <dd>When a graphic renders incorrectly, I can isolate one triangle and check its coordinates, colours and vertex count before debugging the whole scene.</dd>
+              </dl>
+              <a href="https://github.com/MarkMichalak/INFO-3111-C-Graphics-Programming/commit/ceda18ce836eac959caf9d506deef3861b96dee9">See my OpenGL changes</a>
             </div>
           </article>
         </li>
@@ -123,7 +310,7 @@
       <div>
         <p>I’m Mark Michalak. I lead construction crews in London, Ontario, while studying Computer Programming and Analysis at Fanshawe College.</p>
         <p>On site, I spend a lot of time asking the people doing the work what’s slowing them down. That’s where I like to start with software, too.</p>
-        <p>Away from the job site and the keyboard, I’m usually chasing a faster 5K.</p>
+        <p>At home, I run a server called Atlas on a 2017 MacBook Pro. It’s where I practise deploying apps, reading logs and figuring out why a service went down. When I step away from the keyboard, I’m usually chasing a faster 5K.</p>
         <div class="links">
           <a id="resume" href="assets/resume.pdf" download="Mark-Michalak-Resume.pdf">Resume <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
           <a id="transcript" href="assets/transcript.pdf" download="Mark-Michalak-Transcript.pdf">Transcript <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
