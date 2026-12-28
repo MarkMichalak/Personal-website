@@ -220,6 +220,24 @@ article { position: relative; }
 .enhanced article { height: 100%; display: flex; flex-direction: column; }
 .enhanced article p { flex: 1; }
 article img { width: 100%; height: auto; display: block; border-radius: 20px; }
+article .tandem-art { aspect-ratio: 600 / 410; object-fit: cover; object-position: right center; }
+/* Keep the site link above the project button’s full-card hit area. */
+.project-site {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  padding-block: 5px;
+  margin-top: 4px;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: .2em;
+}
+.project-site:hover { color: #be390e; }
 h3 { font-size: clamp(1.25rem, 1.75vw, 1.55rem); letter-spacing: -.04em; margin: 7px 0 9px; }
 h3 button { letter-spacing: inherit; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
 h3 button::before { content: ""; position: absolute; inset: 0; border-radius: 20px; }
@@ -258,13 +276,23 @@ dialog {
 dialog::backdrop { background: #16161299; }
 dialog .circle { position: absolute; right: 16px; top: 16px; background: var(--paper); z-index: 1; }
 #project form { position: sticky; top: 0; z-index: 2; }
-.project-content { padding: 28px; }
+.project-content { --inset: 28px; padding: var(--inset); }
 .project-content img { float: left; width: 87px; height: 64px; object-fit: cover; border-radius: 12px; margin-right: 16px; }
+.project-content img.tandem-art {
+  float: none;
+  display: block;
+  width: calc(100% + 2 * var(--inset));
+  height: auto;
+  margin: calc(-1 * var(--inset)) calc(-1 * var(--inset)) 20px;
+  border-radius: 0;
+  aspect-ratio: 2.15;
+  object-position: right center;
+}
 .project-content .kind { margin: 2px 42px 0 0; }
 .project-content h2 { margin: 6px 34px 0 0; font-size: clamp(1.4rem, 4vw, 1.8rem); }
 .project-content > p { clear: both; padding-block: 18px; border-bottom: 1px solid var(--rule); }
 @media (max-width: 560px) {
-  .project-content { padding: 22px; }
+  .project-content { --inset: 22px; }
   .project-content img { float: none; margin-bottom: 14px; }
   .project-content .kind, .project-content h2 { margin-right: 0; }
   .project-content > p { padding-block: 10px 16px; }
