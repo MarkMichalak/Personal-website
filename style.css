@@ -221,6 +221,7 @@ article { position: relative; }
 .enhanced article p { flex: 1; }
 article img { width: 100%; height: auto; display: block; border-radius: 20px; }
 article .tandem-art { aspect-ratio: 600 / 410; object-fit: cover; object-position: right center; }
+article .goth-icon { aspect-ratio: 600 / 410; object-fit: cover; object-position: center 44%; }
 /* Keep the site link above the project button’s full-card hit area. */
 .project-site {
   position: relative;
@@ -278,6 +279,7 @@ dialog .circle { position: absolute; right: 16px; top: 16px; background: var(--p
 #project form { position: sticky; top: 0; z-index: 2; }
 .project-content { --inset: 28px; padding: var(--inset); }
 .project-content img { float: left; width: 87px; height: 64px; object-fit: cover; border-radius: 12px; margin-right: 16px; }
+.project-content img.goth-icon { width: 76px; height: 76px; border-radius: 17px; }
 .project-content img.tandem-art {
   float: none;
   display: block;
